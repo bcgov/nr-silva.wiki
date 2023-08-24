@@ -3,7 +3,7 @@
 Sprint Name | Date | Highlights | Presentation Slides | Recording Link
 -- | -- | -- | -- | --
 Sprint 0 | February 28, 2023 | n/a | [Sprint 0 Slides.pdf](https://bcgov.sharepoint.com/:b:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%200%20Slides.pdf?csf=1&web=1&e=ux3Dgd) | [Sprint 0 Review.mp4](https://bcgov.sharepoint.com/:v:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%200%20Review.mp4?csf=1&web=1&e=CkJD13)
-Sprint Arbutus | March 21, 2023 | * Onboarded a Full Stack Developer: Jazz * Web Browser Compatibility investigation (in progress) * More Interviews ConductedUpcoming Plans for Collaborating in Mural (analyzing interview notes & annotating screen captures) | [Sprint Arbutus Slides.pdf](https://bcgov.sharepoint.com/:b:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%20Arbutus%20Slides.pdf?csf=1&web=1&e=0KsjeE) | [Sprint Arbutus Review.mp4](https://bcgov.sharepoint.com/:v:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%20Arbutus%20Review.mp4?csf=1&web=1&e=Pe7hOL)
+Sprint Arbutus | March 21, 2023 | <ul><li>Onboarded a Full Stack Developer: Jazz</li><li> Web Browser Compatibility investigation (in progress)</li><li> More Interviews Conducted</li> <li>Upcoming Plans for Collaborating in Mural (analyzing interview notes & annotating screen captures)</li></ul> | [Sprint Arbutus Slides.pdf](https://bcgov.sharepoint.com/:b:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%20Arbutus%20Slides.pdf?csf=1&web=1&e=0KsjeE) | [Sprint Arbutus Review.mp4](https://bcgov.sharepoint.com/:v:/r/teams/03678/Shared%20Documents/General/Team%20Silva/Sprint%20Review%20Recordings/Sprint%20Arbutus%20Review.mp4?csf=1&web=1&e=Pe7hOL)
 Sprint Balsam | April 12, 2023 | Welcomed a Changement Advisor: DonaWeb Browser CompatibilityGot access to and updated DELIVERY EnvironmentActivities screen tested but not deployedInbox Search screen development in progressMore Interviews ConductedInterview content analysis has begunMapping the Opening Key workflowPreliminary plan for SILVA's tech stack;Preliminary plan for data migration from Oracle to somewhere else | Sprint Balsam Slides.pdf | Sprint Balsam Review.mp4
 Sprint Cedar | May 3, 2023 | Business change management introductionWeb Browser Compatibility315 Activities screen - tested but not deployed210 Inbox Search screen - testing in progress310 Stocking Standards - testing in progress325 Milestones - development in progressMore Interviews ConductedInterview content analysis has begunMural Link: Superboard - Sprint CedarFront-end tech stack development in progress | Sprint Cedar Slides.pdf | Sprint Cedar Review.mp4
 Sprint Dogwood | May 24, 2023 | Business change team member introduction (Rob)Web Browser Compatibility - Deployed to DLVR; ready to deploy to TEST315 Activities210 Inbox Search310 Stocking Standards325 MilestonesMore Interviews ConductedInterview content analysis has begunMural Link: Superboard - Sprint DogwoodFront-end tech stack developmentReact x TypeScript x Carbon installedIntegration with FAM in progress | Sprint Dogwood Slides.pdf | Sprint Dogwood Review.mp4
@@ -120,89 +120,3 @@ Sprint Hickory	September 6, 2023
 	
 	
 
-Sprint Iris	
-	
-	
-	
-
-Sprint Juniper	
-	
-	
-	
-
-Sprint Kiwi	
-	
-	
-	
-
-Sprint Larch	
-	
-	
-	
-
-Sprint Maple	
-	
-	
-	
-
-Sprint Nettle	
-	
-	
-	
-
-Sprint Oak	
-	
-	
-	
-
-Sprint Pine	
-	
-	
-	
-
-Sprint Quercus	
-	
-	
-	
-
-Sprint Redwood	
-	
-	
-	
-
-Sprint Sequoia	
-	
-	
-	
-
-Sprint Tamarack	
-	
-	
-	
-
-Sprint Ulmus	
-	
-	
-	
-
-Sprint Vanilla	
-	
-	
-	
-
-Sprint Willow	
-	
-	
-	
-
-Sprint Xmas Tree	
-	
-	
-	
-
-Sprint Yew	
-	
-	
-	
-
-Sprint Ziziphus
