@@ -1,10 +1,14 @@
 ![teamSilvaLogo](https://github.com/bcgov/nr-silva/assets/26177911/380885a3-98e7-48ca-a486-bc0adb0c2a20)
 
+<h3>About Team Silva</h3><p><span>Team Silva was created to modernize the silviculture application, RESULTS (Reporting Silviculture Updates and Land Status Tracking System). Team Silva is a team in the <a href="https://apps.nrs.gov.bc.ca/int/confluence/display/FSAAR/Forestry+Suite+of+Applications">Forestry Suite of Applications Program</a>.</span></p><p><span style="color: #313132;">Silviculture is the growth and management of trees to meet <a href="https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture">B.C.'s resource management objectives</a>.&nbsp;</span></p><p>RESULTS is the Ministry of Forests' database for silviculture information, land base investment and the tracking of reforestation obligations. <span style="letter-spacing: 0.0px;">The data in RESULTS informs decisions about how to use B.C.'s forests.</span></p><p>Silva was chosen as the name for this team because <em>silva </em>is the root word in silviculture that means forest or woodland in Latin. Silva is also a common Portuguese family name and this team has many Brazilian members from Encora.</p>
+
+<p><br /></p>
+
 <h3>Compass</h3><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
 
 <p><br /></p>
 
-<h3>About Team Silva</h3><p><span>Team Silva was created to modernize the silviculture application, RESULTS (Reporting Silviculture Updates and Land Status Tracking System). Team Silva is a team in the <a href="https://apps.nrs.gov.bc.ca/int/confluence/display/FSAAR/Forestry+Suite+of+Applications">Forestry Suite of Applications Program</a>.</span></p><p><span style="color: #313132;">Silviculture is the growth and management of trees to meet <a href="https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture">B.C.'s resource management objectives</a>.&nbsp;</span></p><p>RESULTS is the Ministry of Forests' database for silviculture information, land base investment and the tracking of reforestation obligations. <span style="letter-spacing: 0.0px;">The data in RESULTS informs decisions about how to use B.C.'s forests.</span></p><p>Silva was chosen as the name for this team because <em>silva </em>is the root word in silviculture that means forest or woodland in Latin. Silva is also a common Portuguese family name and this team has many Brazilian members from Encora.</p><p><br /></p><h3>Active team members</h3>
+<h3>Active team members</h3>
 
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
