@@ -1,0 +1,1 @@
+Mapping database objects such as tables, packages, and procedures to describe business rules, data modeling, and entity relations.
