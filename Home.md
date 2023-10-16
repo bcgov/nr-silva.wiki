@@ -4,7 +4,7 @@
 
 <p><br /></p>
 
-<h3>Team Silva's compass</h3><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
+<h3>Team Silva's internal compass</h3><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
 
 <p><br /></p>
 
