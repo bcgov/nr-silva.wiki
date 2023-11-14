@@ -19,7 +19,13 @@ Name | Role | Email | IDIR | Github | Duration
 **Rob** Mangelsdorf (he/him) | Change Advisor | robert.mangelsdorf@gov.bc.ca | rmangels |   | 2023 May to present
 **Nanda** Maria Fernanda Ferreira Soares (she/her) | User Experience Design | maria.soares@encora.com | mferreir | mariafernanda31 | 2023 Jul 24 to present
 **Ricardo** Montania Prado de Campos (he/him) | Full Stack Developer | ricardo.campos@encora.com | rdecampo | rmcampos | 2023 Jul 24 to present
-**Thiago** Narezi Sanchez (he/him) | Data Engineer | thiago.sanchez@encora.com | tsanchez | thiagosanchezenc | 2023 Jul 24 to present
+<br>
+
+**Past team members**
+
+Name | Role | Email | IDIR | Github | Duration
+-- | -- | -- | -- | -- | --
+**Thiago** Narezi Sanchez (he/him) | Data Engineer | thiago.sanchez@encora.com | tsanchez | thiagosanchezenc | 2023 Jul 24 to 2023 Nov 10
 
 <p><br /></p>
 
