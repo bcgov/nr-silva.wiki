@@ -21,7 +21,7 @@ Name | Role | Email | IDIR | Github | Duration
 **Ricardo** Montania Prado de Campos (he/him) | Full Stack Developer | ricardo.campos@encora.com | rdecampo | rmcampos | 2023 Jul 24 to present
 <br>
 
-**Past team members**
+**Previous team members**
 
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
