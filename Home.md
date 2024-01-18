@@ -13,7 +13,6 @@
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
 **Caroline** Wood (she/her) | Product Owner | caroline.wood@gov.bc.ca | carowood | carolinemwood | 2023 Jan 30 to present
-**Jack** Sam (he/him) | Service Designer | jack.sam@gov.bc.ca | jacksam | jackwingsam | 2023 Jan 16 to 2024 Feb 1
 **Jazz** Jaskirat Singh Grewal (he/him) | Full Stack Developer | jaskiratsingh.grewal@gov.bc.ca | jasgrewa | jazzgrewal | 2023 Mar 6 to present
 **Dona** Stapley (she/her) | Change Advisor | dona.stapley@gov.bc.ca | dstapley |   | 2023 Apr 6 to present
 **Rob** Mangelsdorf (he/him) | Change Advisor | robert.mangelsdorf@gov.bc.ca | rmangels |   | 2023 May to present
@@ -27,6 +26,8 @@ Name | Role | Email | IDIR | Github | Duration
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
 **Thiago** Narezi Sanchez (he/him) | Data Engineer | thiago.sanchez@encora.com | tsanchez | thiagosanchezenc | 2023 Jul 24 to 2023 Nov 10
+**Jack** Sam (he/him) | Service Designer | jack.sam@gov.bc.ca | jacksam | jackwingsam | 2023 Jan 16 to 2024 Jan 17
+
 
 <p><br /></p>
 
