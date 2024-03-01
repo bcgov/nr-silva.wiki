@@ -21,14 +21,6 @@ Name | Role | Email | IDIR | Github | Duration
 **Márcio** Nemec (he/him) | Data Engineer | marcio.santos@encora.com | MARSANTO | marcionemec-daitan | 2023 Nov to present
 <br>
 
-**Previous team members**
-
-Name | Role | Email | IDIR | Github | Duration
--- | -- | -- | -- | -- | --
-**Thiago** Narezi Sanchez (he/him) | Data Engineer | thiago.sanchez@encora.com | tsanchez | thiagosanchezenc | 2023 Jul 24 to 2023 Nov 10
-**Jack** Sam (he/him) | Service Designer | jack.sam@gov.bc.ca | jacksam | jackwingsam | 2023 Jan 16 to 2024 Jan 17
-
-
 <p><br /></p>
 
 <h1>Team Logo</h1><p>The Team Silva logo depicts the life cycle of a tree from cone, germling, sapling, pole to mature tree. This image also represents Team Silva's use of Agile/Scrum methodology, specifically showing that we deliver services in an iterative cycle over time, instead of all at once at the end.&nbsp;</p><p>The image used for this logo is watercolour painting by Caroline Wood.</p><p style="text-align: left;">The font in the Team Silva logo is <a href="https://hanken.co/products/glacial-indifference?_pos=1&amp;_sid=5261ee1a7&amp;_ss=r">Glacial Indifference by Hanken Design Co</a>.</p><p>The final composition of this logo was arranged in Inkscape by Jack Sam.</p><p>Inkscape file: <a class="confluence-link" href="https://apps.nrs.gov.bc.ca/int/confluence/download/attachments/146449870/teamSilvaLogo.svg?version=2&amp;modificationDate=1678743837000&amp;api=v2" data-linked-resource-container-id="146449870" data-linked-resource-container-version="72" data-linked-resource-content-type="image/svg+xml" data-linked-resource-id="153944801" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="teamSilvaLogo.svg" data-base-url="https://apps.nrs.gov.bc.ca/int/confluence">teamSilvaLogo.svg</a></p><p><br /></p>
