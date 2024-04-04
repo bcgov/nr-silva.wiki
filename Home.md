@@ -8,7 +8,7 @@
 
 <p><br /></p>
 
-<h1>Active team members</h1>
+<h1>Team members</h1>
 
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
