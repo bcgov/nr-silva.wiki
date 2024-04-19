@@ -19,12 +19,12 @@ This page goes through the process of data extraction from Oracle (THE schema) a
   - `SILVA.ORACLE_EXTRACTION_LOGS`
   - ℹ️ Both Postgres tables purposes are to store Dashboard data only
 - **The job**:
-  - Step 1: Read all required Oracle tables for the last 24 months, querying once to each table;
-  - Step 2: Clean previous content on Postgres tables
-  - Step 3: Load data into Postgres tables
-  - Step 4: Clean previous logs stored
-  - Step 5: Saves all logs
-  - Step 6: There are no step 6. It's done.
+  - Step 1: Read all required Oracle tables from the last 24 months, querying once to each table;
+  - Step 2: Clean previous content on Postgres tables;
+  - Step 3: Load data into Postgres tables;
+  - Step 4: Clean previous logs stored;
+  - Step 5: Saves all logs;
+  - Step 6: There are no step 6. It's done!
 - On average all the processes takes around 55 to 62 seconds. (On TEST, DBQ01)
 - Monitoring
   - It's possible to request the last extraction logs through a REST API call
@@ -40,7 +40,7 @@ This page goes through the process of data extraction from Oracle (THE schema) a
 
 ## Cron-job
 
-SILVA back end REST API is built on top of [Spring Boot](https://spring.io/projects/spring-boot), that provides scheduling capabilities out of the box. One of the options to work with schedules are to use a `cron` expression. With that creating jobs it's a simple process.
+SILVA back end REST API is built on top of [Spring Boot](https://spring.io/projects/spring-boot), that provides scheduling capabilities out of the box. One of the options to work with schedules it's to use a `cron` expression. With that, creating jobs can be a simple process.
 
 The expression defines when the job will run, here we can see: at 11 PM Monday to Friday. Here's the `java` implementation:
 
