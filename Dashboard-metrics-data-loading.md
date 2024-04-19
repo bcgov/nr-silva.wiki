@@ -5,7 +5,7 @@ This document outlines the process of extracting from Oracle (THE schema) and lo
 - **Schedule**: Asynchronous cron-job runs **daily** at **11 PM** from **Monday to Friday**.
 - **Data sources**:
   - **Source**: `THE` schema on **Oracle**
-  - **Destiny**: `SILVA` schema on **Postgres**
+  - **Destination**: `SILVA` schema on **Postgres**
 - **Tables read on Oracle**:
   - `THE.OPENING`
   - `THE.RESULTS_ELECTRONIC_SUBMISSION`
@@ -24,7 +24,7 @@ This document outlines the process of extracting from Oracle (THE schema) and lo
   3. Load data into Postgres tables.
   4. Clean previous logs stored.
   5. Saves all logs.
-  - Step 6: There are no step 6. It's done!
+  6. There are no step 6. It's done!
 - **Duration**: The process tipically takes around 55 to 62 seconds on TEST environment (DBQ01)
 - **Monitoring**:
   - Extraction logs can be requested via a REST API call.
