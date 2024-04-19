@@ -30,7 +30,7 @@ This page goes through the process of data extraction from Oracle (THE schema) a
   - It's possible to request the last extraction logs through a REST API call
   - Here: https://nr-silva-281-backend.apps.silver.devops.gov.bc.ca/swagger-ui/index.html#/Dashboard%20Extraction%20(SILVA)/getLastExtractionLogs
   - You'll need a Bearer token with IDIR credentials
-- Can be triggered manually?
+- It can be manually triggered?
   - Yes. There's a resource for that, can be requested through a POST request call.
   - Here: https://nr-silva-281-backend.apps.silver.devops.gov.bc.ca/swagger-ui/index.html#/Dashboard%20Extraction%20(SILVA)/startExtractionProcessManually
   - You'll need a Bearer token with IDIR credentials
