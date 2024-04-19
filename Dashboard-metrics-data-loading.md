@@ -154,9 +154,9 @@ WHERE raac.RESULTS_AUDIT_ACTION_CODE IN (?1);
 
 ## Tables loaded into Postgres
 
-For data loading, the process happened differently, using tools such as **Hibernate ORM** and **JPA**. Hibernate provides Object-relational Mapping for Java classes, where deelopers can write Java code and Hibernate turns that into SQL code. JPA stands use to stand for Java Persistence API, but it got improved and replaced by Jakarta, now it means Jakarta Persistence API.
+For data loading, the process happened differently, using tools such as **Hibernate ORM** and **JPA**. Hibernate provides Object-relational Mapping for Java classes, where developers can write Java code and Hibernate turns that into SQL code. JPA use to stand for *Java Persistence API*, but it got improved and replaced by Jakarta, now it means *Jakarta Persistence API*.
 
-That means there's no SQL code write for loading data. Simply calling Java-defined classes and interfaced does the trick.
+That means there's no SQL code written for data loading. Simply calling Java-defined classes and interfaced does the trick.
 
 Code samples:
 
