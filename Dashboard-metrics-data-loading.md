@@ -25,6 +25,16 @@ This page goes through the process of data extraction from Oracle (THE schema) a
   - Step 4: Clean previous logs stored
   - Step 5: Saves all logs
   - Step 6: There are no step 6. It's done.
+- On average all the processes takes around 55 to 62 seconds. (On TEST, DBQ01)
+- Monitoring
+  - It's possible to request the last extraction logs through a REST API call
+  - Here: https://nr-silva-281-backend.apps.silver.devops.gov.bc.ca/swagger-ui/index.html#/Dashboard%20Extraction%20(SILVA)/getLastExtractionLogs
+  - You'll need a Bearer token with IDIR credentials
+- Can be triggered manually?
+  - Yes. There's a resource for that, can be requested through a POST request call.
+  - Here: https://nr-silva-281-backend.apps.silver.devops.gov.bc.ca/swagger-ui/index.html#/Dashboard%20Extraction%20(SILVA)/startExtractionProcessManually
+  - You'll need a Bearer token with IDIR credentials
+  - **Only a few IDIR users can trigger this**
 
 # Long version
 
@@ -177,6 +187,20 @@ openingsLastYearRepository.saveAllAndFlush(openingsLastYearMap.values());
 Take a look here for more:
 - https://hibernate.org/
 - https://spring.io/projects/spring-data-jpa
+
+## Monitoring
+
+The table `ORACLE_EXTRACTION_LOGS` stores all the log messages, including warnings and possible data inconsistencies found. Only logs from the last extraction will be stored.
+
+There are two API endpoints that allows request logs or manually triggering the job
+
+![2024-04-18_18-14](https://github.com/bcgov/nr-silva/assets/2219519/81b5d888-6fdc-40db-aa69-9ff725ada8b5)
+
+Here's how they look like on a request response:
+
+![2024-04-18_18-14_1](https://github.com/bcgov/nr-silva/assets/2219519/2767dd75-d2a7-4857-9e67-9e7f7f1d6faf)
+
+For the manual trigger, only a few teammembers and managers can request with their IDIR usernames.
 
 # Notes
 
