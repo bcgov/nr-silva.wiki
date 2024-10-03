@@ -13,6 +13,7 @@
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
 **Caroline** Wood (she/her) | Product Owner | caroline.wood@gov.bc.ca | carowood | carolinemwood | 2023 Jan 30 to present
+**Nicolas** Livanos (he/him) | Scrum Master | nicolas.livanos@gov.bc.ca |  |  | 2024 Aug 01 to present
 **Jazz** Jaskirat Singh Grewal (he/him) | Full Stack Developer | jaskiratsingh.grewal@gov.bc.ca | jasgrewa | jazzgrewal | 2023 Mar 6 to present
 **Dona** Stapley (she/her) | Change Advisor | dona.stapley@gov.bc.ca | dstapley |   | 2023 Apr 6 to present
 **Rob** Mangelsdorf (he/him) | Change Advisor | robert.mangelsdorf@gov.bc.ca | rmangels |   | 2023 May to present
