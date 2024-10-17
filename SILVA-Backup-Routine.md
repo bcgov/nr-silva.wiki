@@ -26,7 +26,7 @@ In a nutshell:
 
 Example command:
 
-`pg_dump \
+`pg_dump
 -U ${POSTGRESQL_USER} \
 -h ${NAME}-${ZONE}-database \
 -d ${POSTGRESQL_DATABASE} \
