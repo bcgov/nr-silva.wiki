@@ -24,6 +24,7 @@ In a nutshell:
 1. Copy the latest saved backup SQL file for the restore dir, for easily access.
 
 Example command:
+
 `pg_dump \
 -U ${POSTGRESQL_USER} \
 -h ${NAME}-${ZONE}-database \
