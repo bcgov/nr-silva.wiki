@@ -26,22 +26,22 @@ In a nutshell:
 
 Example command:
 
-`pg_dump \`
-`-U ${POSTGRESQL_USER} \`
-`-h ${NAME}-${ZONE}-database \`
-`-d ${POSTGRESQL_DATABASE} \`
-`--data-only \`
-`--schema=nr-spar \`
-`--inserts \`
-`--no-comments \`
-`--on-conflict-do-nothing \`
-`--no-sync \`
-`--exclude-table=table1 \`
-`--exclude-table=table2 \`
-`--file=${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql \`
-`&&`
-`find "${BACKUP_DIR}" -type f -mtime +$NUM_BACKUPS -exec rm -f {} \; &&`
-`cp -r ${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql ${RESTORE_DIR}/W0__restore.sql`
+`pg_dump \
+-U ${POSTGRESQL_USER} \
+-h ${NAME}-${ZONE}-database \
+-d ${POSTGRESQL_DATABASE} \
+--data-only \
+--schema=nr-spar \
+--inserts \
+--no-comments \
+--on-conflict-do-nothing \
+--no-sync \
+--exclude-table=table1 \
+--exclude-table=table2 \
+--file=${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql \
+&&
+find "${BACKUP_DIR}" -type f -mtime +$NUM_BACKUPS -exec rm -f {} \; &&
+cp -r ${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql ${RESTORE_DIR}/W0__restore.sql`
 
 Notes:
 
