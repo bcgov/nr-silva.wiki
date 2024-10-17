@@ -54,7 +54,7 @@ pg_dump \
 --file=${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql \
 &&
 find "${BACKUP_DIR}" -type f -mtime +$NUM_BACKUPS -exec rm -f {} \; &&
-cp -r ${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql ${RESTORE_DIR}/W0__restore.sql
+cp -r ${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql ${RESTORE_DIR}/W0__restore.sql`
 
 Notes:
 
@@ -72,25 +72,25 @@ Notes:
 
 If you need to copy the backup file for any reason, here's how you can do it.
 
-echo "Creating backup folder"
-mkdir -p backups
+`echo "Creating backup folder"`
+`mkdir -p backups`
  
-echo "Waiting for Pod to Start"
+`echo "Waiting for Pod to Start"`
  
-oc wait --for=condition=Ready pod/nr-forest-client-782-database-pvc-backup --timeout=300s
+`oc wait --for=condition=Ready pod/nr-forest-client-782-database-pvc-backup --timeout=300s`
  
-echo "Copying backup file"
+`echo "Copying backup file"`
  
-oc cp nr-forest-client-782-database-pvc-backup:/tmp/backup/backup_2024-02-05.sql ./backups/backup_2024-02-05.sql
+`oc cp nr-forest-client-782-database-pvc-backup:/tmp/backup/backup_2024-02-05.sql ./backups/backup_2024-02-05.sql`
  
-oc cp nr-forest-client-782-database-pvc-backup:/tmp/backup/backup_$(date +%Y-%m-%d).sql ./backups/backup_$(date +%Y-%m-%d).sql
+`oc cp nr-forest-client-782-database-pvc-backup:/tmp/backup/backup_$(date +%Y-%m-%d).sql ./backups/backup_$(date +%Y-%m-%d).sql`
  
  
-echo "Deleting backup pod"
+`echo "Deleting backup pod"`
  
-oc process -f backup.yml | oc delete -f -
+`oc process -f backup.yml | oc delete -f -`
  
-oc delete po --field-selector=status.phase==Succeeded
+`oc delete po --field-selector=status.phase==Succeeded`
 
 # References
 
