@@ -40,8 +40,8 @@ Example command:
 &&
 find "${BACKUP_DIR}" -type f -mtime +$NUM_BACKUPS -exec rm -f {} \; &&
 cp -r ${BACKUP_DIR}/backup_$(date +%Y-%m-%d).sql ${RESTORE_DIR}/W0__restore.sql`
-Notes:
 
+Notes:
 * `--data-only`: Dump only the data, not the schema (data definitions). Table data, large objects, and sequence values are dumped.
 * `--inserts`: we use insert because it's more readable and easy to understand.
 * `--no-comments`: discard comments.
@@ -51,7 +51,8 @@ Notes:
 * `--file`: saves into a file named, for example, /tmp/backup/backup_2024-10-01.sql
 # Manual handling, if required
 If you need to copy the backup file for any reason, here's how you can do it.
-echo "Creating backup folder"
+
+`echo "Creating backup folder"
 mkdir -p backups
 echo "Waiting for Pod to Start"
 oc wait --for=condition=Ready pod/nr-forest-client-782-database-pvc-backup --timeout=300s
