@@ -30,7 +30,7 @@ Example command:
 -h ${NAME}-${ZONE}-database \
 -d ${POSTGRESQL_DATABASE} \
 --data-only \
---schema=nr-spar \
+--schema=nr-silva \
 --inserts \
 --no-comments \
 --on-conflict-do-nothing \
