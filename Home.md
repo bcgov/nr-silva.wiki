@@ -1,6 +1,6 @@
 ![teamSilvaLogo](https://github.com/bcgov/nr-silva/assets/26177911/380885a3-98e7-48ca-a486-bc0adb0c2a20)
 
-<h1>About Team Silva</h1><p><span>Team Silva was created to modernize the silviculture application, RESULTS (Reporting Silviculture Updates and Land Status Tracking System). Team Silva is a team in the <a href="https://apps.nrs.gov.bc.ca/int/confluence/display/FSAAR/Forestry+Suite+of+Applications">Forestry Suite of Applications Program</a>.</span></p><p><span style="color: #313132;">Silviculture is the growth and management of trees to meet <a href="https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture">B.C.'s resource management objectives</a>.&nbsp;</span></p><p>RESULTS is the Ministry of Forests' database for silviculture information, land base investment and the tracking of reforestation obligations. <span style="letter-spacing: 0.0px;">The data in RESULTS informs decisions about how to use B.C.'s forests.</span></p><p>Silva was chosen as the name for this team because <em>silva </em>is the root word in silviculture that means forest or woodland in Latin. Silva is also a common Portuguese family name and this team has many Brazilian members from Encora.</p>
+<h1>About Team Silva</h1><p><span>Team Silva was created to modernize the silviculture application, RESULTS (Reporting Silviculture Updates and Land Status Tracking System). Team Silva is a team in the <a href="https://apps.nrs.gov.bc.ca/int/confluence/display/FSAAR/Forestry+Suite+of+Applications">Forestry Suite of Applications Program</a>.</span></p><p><span style="color: #313132;">Silviculture is the growth and management of trees to meet <a href="https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture">B.C.'s resource management objectives</a>.&nbsp;</span></p><p>RESULTS is the Ministry of Forests' database for silviculture information, land base investment and the tracking of reforestation obligations. <span style="letter-spacing: 0.0px;">The data in RESULTS informs decisions about how to use B.C.'s forests.
 
 <p><br /></p>
 
@@ -13,12 +13,13 @@
 Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
 **Caroline** Wood (she/her) | Product Owner | caroline.wood@gov.bc.ca | carowood | carolinemwood | 2023 Jan 30 to present
-**Nicolas** Livanos (he/him) | Scrum Master | nicolas.livanos@gov.bc.ca |  |  | 2024 Aug 01 to present
+**Pete** Tollestrup (he/him) | Scrum Master | pete.tollestrup@gov.bc.ca |  |  | 2025 Jan 06 to present
+**Paulo** Cruz (he/him) | Full Stack Developer | paulo.cruz@gov.bc.ca |  |  | 2024 Oct 1 to present
+**Craig** Yu (he/him) | Full Stack Developer | craig.yu@gov.bc.ca |  |  | 2025 Jan 6 to present
 **Jazz** Jaskirat Singh Grewal (he/him) | Full Stack Developer | jaskiratsingh.grewal@gov.bc.ca | jasgrewa | jazzgrewal | 2023 Mar 6 to present
+**Nanda** Maria Fernanda Ferreira Soares (she/her) | User Experience Design | maria.soares@encora.com | mferreir | mariafernanda31 | 2023 Jul 24 to present
 **Dona** Stapley (she/her) | Change Advisor | dona.stapley@gov.bc.ca | dstapley |   | 2023 Apr 6 to present
 **Rob** Mangelsdorf (he/him) | Change Advisor | robert.mangelsdorf@gov.bc.ca | rmangels |   | 2023 May to present
-**Nanda** Maria Fernanda Ferreira Soares (she/her) | User Experience Design | maria.soares@encora.com | mferreir | mariafernanda31 | 2023 Jul 24 to present
-**Ricardo** Montania Prado de Campos (he/him) | Full Stack Developer | ricardo.campos@encora.com | rdecampo | rmcampos | 2023 Jul 24 to present
 
 
 <p><br /></p>
