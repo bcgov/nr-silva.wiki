@@ -14,8 +14,8 @@ Name | Role | Email | IDIR | Github | Duration
 -- | -- | -- | -- | -- | --
 **Caroline** Wood (she/her) | Product Owner | caroline.wood@gov.bc.ca | carowood | carolinemwood | 2023 Jan 30 to present
 **Pete** Tollestrup (he/him) | Scrum Master | pete.tollestrup@gov.bc.ca | ptollest | gormless87 | 2025 Jan 06 to present
-**Paulo** Cruz (he/him) | Full Stack Developer | paulo.cruz@gov.bc.ca |  |  | 2024 Oct 1 to present
-**Craig** Yu (he/him) | Full Stack Developer | craig.yu@gov.bc.ca |  |  | 2025 Jan 6 to present
+**Paulo** Cruz (he/him) | Full Stack Developer | paulo.cruz@gov.bc.ca |  | paulushcgcj | 2024 Oct 1 to present
+**Craig** Yu (he/him) | Full Stack Developer | craig.yu@gov.bc.ca |  | [craigyu | 2025 Jan 6 to present
 **Shayan** Khorsandi (he/him) | Full Stack Developer | shayan.khorsandi@gov.bc.ca |  | Abradat | 2025 Apr 1 to present
 **Nanda** Maria Fernanda Ferreira Soares (she/her) | User Experience Design | maria.soares@encora.com | mferreir | mariafernanda31 | 2023 Jul 24 to present
 **Dona** Stapley (she/her) | Change Advisor | dona.stapley@gov.bc.ca | dstapley |   | 2023 Apr 6 to present
