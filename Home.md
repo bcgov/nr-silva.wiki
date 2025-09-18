@@ -1,5 +1,11 @@
 
-<h1>About our team</h1><p><span>Team Verso leads the modernization of the Ministry of Forests' business systems, delivering smarter tools and digital solutions that support natural resource management, land use decision and improve user experience. The team is part of the Forestry Digital Services and is currently modernizing The Reporting Silviculture Updates and Land Status Tracking System (RESULTS) application which is being rebranded as Silva.
+<h1>About our team</h1><p><span>
+
+**Team Verso** is spearheading the modernization of the Ministry of Forests' business systems by delivering intelligent tools and digital solutions that enhance natural resource management, support land use decision-making, and improve user experience. As part of **Forestry Digital Services**, the team is currently upgrading the **Reporting Silviculture Updates and Land Status Tracking System (RESULTS)** application, which is being rebranded as **Silva**.
+
+
+<img width="600" height="600" alt="Thumbnail Image" src="https://github.com/user-attachments/assets/7930726a-55bd-4e63-b9f3-30a93bcaa970" />
+
 
 <p><br /></p>
 
