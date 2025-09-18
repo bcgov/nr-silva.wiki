@@ -1,9 +1,9 @@
 
-<h1>About Team Silva</h1><p><span>Team Silva was created to modernize the silviculture application, RESULTS (Reporting Silviculture Updates and Land Status Tracking System).</span></p><p><span style="color: #313132;">Silviculture is the growth and management of trees to meet <a href="https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture">B.C.'s resource management objectives</a>.&nbsp;</span></p><p>RESULTS is the Ministry of Forests' database for silviculture information, land base investment and the tracking of reforestation obligations. <span style="letter-spacing: 0.0px;">The data in RESULTS informs decisions about how to use B.C.'s forests.
+<h1>About our team</h1><p><span>Team Verso leads the modernization of the Ministry of Forests' business systems, delivering smarter tools and digital solutions that support natural resource management, land use decision and improve user experience. The team is part of the Forestry Digital Services and is currently modernizing The Reporting Silviculture Updates and Land Status Tracking System (RESULTS) application which is being rebranded as Silva.
 
 <p><br /></p>
 
-<h1>Team Silva's internal compass</h1><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
+<h1>Our compass</h1><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
 
 <p><br /></p>
 
