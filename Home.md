@@ -9,7 +9,7 @@
 
 <p><br /></p>
 
-<h1>Our compass</h1><p>Guide users without technical skill to report, analyze and plan silviculture activities.<span style="letter-spacing: 0.0px;">&nbsp;</span><span style="color: #a5adba;">Updated on March 21, 2023.</span></p>
+<h1>Our compass</h1><p>Support users without technical expertise in reporting, analyzing, and planning silviculture activities through intuitive guidance and accessible tools
 
 <p><br /></p>
 
