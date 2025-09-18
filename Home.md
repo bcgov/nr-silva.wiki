@@ -9,7 +9,7 @@
 
 <p><br /></p>
 
-<h1>Our compass</h1><p>Support users without technical expertise in reporting, analyzing, and planning silviculture activities through intuitive guidance and accessible tools
+<h1>Our compass</h1><p>Support users without technical expertise in reporting, analyzing, and planning silviculture activities through intuitive guidance and accessible tools.
 
 <p><br /></p>
 
