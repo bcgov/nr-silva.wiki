@@ -3,7 +3,9 @@
 
 <img width="400" height="400" alt="Thumbnail Image" src="https://github.com/user-attachments/assets/7930726a-55bd-4e63-b9f3-30a93bcaa970" />
 
-**Team Verso** is spearheading the modernization of the Ministry of Forests' business systems by delivering intelligent tools and digital solutions that enhance natural resource management, support land use decision-making, and improve user experience. As part of **Forestry Digital Services**, the team is currently upgrading the **Reporting Silviculture Updates and Land Status Tracking System (RESULTS)** application, which is being rebranded as **Silva**.
+**Team Verso** is spearheading the modernization of the Ministry of Forests' business systems by delivering intelligent tools and digital solutions that enhance natural resource management, support land use decision-making, and improve user experience. 
+
+As part of **Forestry Digital Services**, the team is currently upgrading the **Reporting Silviculture Updates and Land Status Tracking System (RESULTS)** application, which is being rebranded as **Silva**.
 
 <img width="1041" height="492" alt="Silva Homepage GitHub" src="https://github.com/user-attachments/assets/5727877a-5ecb-4b04-b8bc-85e2d9cdb373" />
 
